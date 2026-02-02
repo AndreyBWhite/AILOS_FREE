@@ -11,14 +11,10 @@
             "id": "19b0a32fc476356b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Obsidian/AILOS_FREE/11_STEP1_Problem_Hypotheses_Experiments_Signals/STEP1_DETAILED_DIAGRAM.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "STEP1_DETAILED_DIAGRAM"
+              "title": "New tab"
             }
           }
         ]
@@ -95,7 +91,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Obsidian/AILOS_FREE/11_STEP1_Problem_Hypotheses_Experiments_Signals/STEP1_DETAILED_DIAGRAM.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -105,7 +100,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for STEP1_DETAILED_DIAGRAM"
+              "title": "Backlinks"
             }
           },
           {
@@ -114,12 +109,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Obsidian/AILOS_FREE/11_STEP1_Problem_Hypotheses_Experiments_Signals/STEP1_DETAILED_DIAGRAM.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from STEP1_DETAILED_DIAGRAM"
+              "title": "Outgoing links"
             }
           },
           {
@@ -157,13 +151,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Obsidian/AILOS_FREE/11_STEP1_Problem_Hypotheses_Experiments_Signals/STEP1_DETAILED_DIAGRAM.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of STEP1_DETAILED_DIAGRAM"
+              "title": "Outline"
             }
           }
         ]
@@ -184,6 +177,8 @@
       "bases:Create new base": false
     }
   },
-  "active": "ffa6ff6297c814cb",
-  "lastOpenFiles": []
+  "active": "19b0a32fc476356b",
+  "lastOpenFiles": [
+    "Obsidian/AILOS_FREE/11_STEP1_Problem_Hypotheses_Experiments_Signals/STEP1_DETAILED_DIAGRAM.md"
+  ]
 }
