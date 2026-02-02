@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "5b4d438ed74b0986",
+    "type": "split",
+    "children": [
+      {
+        "id": "2c8146ca86506d33",
+        "type": "tabs",
+        "dimension": 64.64788732394366,
+        "children": [
+          {
+            "id": "914a3f3395e7a80c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Intro/20260118_AILaunchOS_Product_Definition.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "20260118_AILaunchOS_Product_Definition"
+            }
+          },
+          {
+            "id": "08c2bc30fb2104de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Intro/20260118_AILaunchOS_Product_Definition.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "20260118_AILaunchOS_Product_Definition"
+            }
+          },
+          {
+            "id": "983d4cde08189968",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Intro/20260121_AILOS_Roles.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "20260121_AILOS_Roles"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "b49d8cd09557bf14",
+        "type": "tabs",
+        "dimension": 35.352112676056336,
+        "children": [
+          {
+            "id": "ad94acadbc56c282",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Intro/20260121_AILOS_Roles.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "20260121_AILOS_Roles"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e691948a0fbd6b1b",
+    "type": "split",
+    "children": [
+      {
+        "id": "b3a9d8a2d45c8413",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0fa167aed2b681ff",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b50ef35be4e7efd3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6b0d6389b8a74c03",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 423.5
+  },
+  "right": {
+    "id": "949b8d98be38a165",
+    "type": "split",
+    "children": [
+      {
+        "id": "615ede403cdb92bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6c4a0da4ce51b43",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "637a1d5d5dd75b44",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "5bce3b464fcb93f2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "d2c47e36ff1632db",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e1e6ada49e067df5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "983d4cde08189968",
+  "lastOpenFiles": [
+    "00 Intro/20260118_AI_Launch_OS_Analysis.md",
+    "12 GATE1/EXPECTED_MATERIALS.md",
+    "00 Intro/README.md",
+    "11 STEP1 Problem → Hypotheses → Experiments → Signals/PROMPT_STEP1_00_Orchestrator.md",
+    "11 STEP1 Problem → Hypotheses → Experiments → Signals/PROMPT_STEP1_07_Signal_Synthesizer_Gate1.md",
+    "11 STEP1 Problem → Hypotheses → Experiments → Signals/PROMPT_STEP1_01_SMA_ICP_JTBD_Hypotheses.md",
+    "00 Intro/20260121_AILaunchOS_Stages_Diagram.md",
+    "00 Intro/20260121_AILOS_Scheme.md",
+    "00 Intro/20260121_AILOS_Roles.md",
+    "Welcome.md",
+    "00 Intro",
+    "32 GATE3",
+    "22 GATE2",
+    "12 GATE1",
+    "31 STEP3 Build → Release → Measure → Learn",
+    "21 STEP2 Signals → MVP Scope → Domains → Architecture",
+    "11 STEP1 Problem → Hypotheses → Experiments → Signals",
+    "ailaunchos_stages.mermaid",
+    "00 Intro/20260118_AILaunchOS_Product_Definition.md",
+    "00 Intro/20260118_AILaunchOS_Product_Definition v1.md",
+    "00 Intro/20260120_Presentation plan.md",
+    "00 Intro/20260120_Presentation_Plan.md",
+    "00 Intro/20260120_Presentation plan ChatGPT.md",
+    "_Attachments/20260118_Presentation_plan.txt",
+    "_Attachments"
+  ]
+}
