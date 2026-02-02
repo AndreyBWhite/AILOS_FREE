@@ -4,72 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2c8146ca86506d33",
-        "type": "tabs",
-        "dimension": 64.64788732394366,
-        "children": [
-          {
-            "id": "914a3f3395e7a80c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 Intro/20260118_AILaunchOS_Product_Definition.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "20260118_AILaunchOS_Product_Definition"
-            }
-          },
-          {
-            "id": "08c2bc30fb2104de",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 Intro/20260118_AILaunchOS_Product_Definition.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "20260118_AILaunchOS_Product_Definition"
-            }
-          },
-          {
-            "id": "983d4cde08189968",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 Intro/20260121_AILOS_Roles.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "20260121_AILOS_Roles"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
         "id": "b49d8cd09557bf14",
         "type": "tabs",
-        "dimension": 35.352112676056336,
         "children": [
           {
             "id": "ad94acadbc56c282",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00 Intro/20260121_AILOS_Roles.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "20260121_AILOS_Roles"
+              "title": "New tab"
             }
           }
         ]
@@ -234,8 +179,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "983d4cde08189968",
+  "active": "ad94acadbc56c282",
   "lastOpenFiles": [
+    "12_GATE1/GATE1.md",
+    "12_GATE1/GATE1_EXPECTED_MATERIALS.md",
+    "22_GATE2/GATE2.md",
+    "32_GATE3/GATE3.md",
+    "00_Intro/START_HERE.md",
+    "32_GATE3/GATE3_EXPECTED_MATERIALS.md",
+    "00_Intro/README.md",
     "00 Intro/20260118_AI_Launch_OS_Analysis.md",
     "12 GATE1/EXPECTED_MATERIALS.md",
     "00 Intro/README.md",
